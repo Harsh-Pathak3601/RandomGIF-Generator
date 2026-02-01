@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Page background */
+.background {
+  background-color: #b1d2ff;
+  background-image:
+    radial-gradient(#ffffff 2.5px, transparent 2.5px),
+    radial-gradient(#ffffff 2.5px, transparent 2.5px);
+  background-size: 36px 36px;
+  background-position: 0 0, 18px 18px;
+}
+
+/* Loading spinner */
+.spinner {
+  margin: 40px;
+  width: 11.2px;
+  height: 11.2px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  animation: spinner-z355kx 1s infinite linear;
+
+  box-shadow:
+    28px 0px 0 0 #ffffff,
+    17.4px 21.8px 0 0 #ffffff,
+    -6.2px 27.2px 0 0 #ffffff,
+    -25.2px 12px 0 0 #ffffff,
+    -25.2px -12px 0 0 #ffffff,
+    -6.2px -27.2px 0 0 #ffffff,
+    17.4px -21.8px 0 0 #ffffff;
+}
+
+@keyframes spinner-z355kx {
+  to {
+    transform: rotate(360deg);
+  }
+}
